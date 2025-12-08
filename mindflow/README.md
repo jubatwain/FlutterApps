@@ -1,4 +1,4 @@
-# 🧠 MindFlow - Complete Implementation Guide
+# 🧠 MindFlow
 
 ## Overview
 MindFlow is a beautiful, culturally-relevant mental wellness app designed specifically for the Kenyan context. It helps users track their mood, understand patterns, and access local mental health resources.
