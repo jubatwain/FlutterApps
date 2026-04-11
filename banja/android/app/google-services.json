@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "289035110427",
+    "project_id": "banja-6784a",
+    "storage_bucket": "banja-6784a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:289035110427:android:00a4966faf803eaded10be",
+        "android_client_info": {
+          "package_name": "com.jubatwain.banja"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqpGK87AsuJX38AaEUc20Vs3gZgSEaGE8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
